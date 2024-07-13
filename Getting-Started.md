@@ -1,8 +1,13 @@
-Spring CLI vs Spring Boot CLI
+# Spring CLI vs Spring Boot CLI
 
-java 17
-Spring cli
+## Java 17
+
+### Spring CLI
+
 Currently, the Spring CLI only supports Maven projects.
+
+## Create a New Spring AI Application
+
 
 Create a new Spring AI application:
 
