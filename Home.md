@@ -68,3 +68,19 @@ Bringing Your Data & APIs to the AI Model
 
 Note that the GPT 3.5/4.0 dataset extends only until September 2021
 Three techniques exist for customizing the AI model to incorporate your data:
+
+Fine-Tuning: Adjusts the model internally but is complex and resource-intensive.
+Prompt Stuffing: Embeds data within the prompt using techniques to fit within token limits. Spring AI assists with this through Retrieval Augmented Generation (RAG).
+Function Calling: Registers custom functions to connect the model to external APIs, with Spring AI simplifying the required code.
+
+![image](https://github.com/user-attachments/assets/508378a3-d0b6-4958-ba93-f9181aa26f52)
+
+--------------------------------------------------------------------------------------------------------------------
+Retrieval Augmented Generation
+
+Retrieval Augmented Generation (RAG) helps incorporate relevant data into AI prompts for accurate responses. It uses an ETL pipeline to read, transform, and load unstructured data into a vector database. This process involves splitting documents semantically and within the AI model’s token limits. When a user asks a question, similar document pieces are retrieved from the vector database and included in the prompt. Spring AI supports this with tools like the QuestionAnswerAdvisor to enable RAG capabilities in applications.
+
+![image](https://github.com/user-attachments/assets/e16ec5c0-4fe9-4a54-b97f-ad8c61857c82)
+
+--------------------------------------------------------------------------------------------------------------------
+Function Calling
