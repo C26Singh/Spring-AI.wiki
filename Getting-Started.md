@@ -6,26 +6,13 @@
 
 Currently, the Spring CLI only supports Maven projects.
 
-## Create a New Spring AI Application
+![image](https://github.com/user-attachments/assets/7214ead3-15aa-45b9-a35a-5cf1cfd27cb0)
+![image](https://github.com/user-attachments/assets/e3037f9f-2832-430a-a9e4-181c0ae16f67)
+![image](https://github.com/user-attachments/assets/a1e9d2b7-776a-4bea-ba2b-49bc37b452c6)
+![image](https://github.com/user-attachments/assets/0a1b2cde-8400-4c72-bba0-807c0db461bd)
+![image](https://github.com/user-attachments/assets/df728186-dc3d-4ef5-844b-1fafe34e83ab)
+![image](https://github.com/user-attachments/assets/6f41cb44-b18c-4028-a491-7124bca0753f)
 
 
-Create a new Spring AI application:
-
-Install Spring CLI.
-Run spring boot new --from ai --name myai.
-Follow the README for setup.
-Integrate AI into an existing Maven project:
-
-Run spring boot add ai.
-Ensure dependencies are added.
-Using Spring Initializr:
-
-Visit [start.spring.io](https://start.spring.io/).
-Select AI models and vector stores.
-Generate and download the project.
-Manual dependency addition:
-
-Add milestone and snapshot repositories.
-Use Spring AI BOM for dependency management.
 
 
