@@ -59,3 +59,12 @@ Tokens are the building blocks of AI models, converting words into tokens on inp
 
 ---------------------------------------------------------------------------------------------
 Structured Output
+AI model outputs usually come as strings, even if they look like JSON. This necessitates creating specialized prompts to get the correct output and then converting it into a usable data structure. Structured output conversion involves using carefully crafted prompts and may require several interactions with the model to get the right format.
+
+![image](https://github.com/user-attachments/assets/386c8c60-caf4-46e1-bdb0-ade37fbbdc87)
+
+---------------------------------------------------------------------------------------------
+Bringing Your Data & APIs to the AI Model
+
+Note that the GPT 3.5/4.0 dataset extends only until September 2021
+Three techniques exist for customizing the AI model to incorporate your data:
