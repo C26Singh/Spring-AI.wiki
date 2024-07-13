@@ -51,3 +51,15 @@ Maven: Add to pom.xml:
   </repository>
 </repositories>
 
+Gradle: Add to build.gradle:
+repositories {
+  mavenCentral()
+  maven { url 'https://repo.spring.io/milestone' }
+  maven { url 'https://repo.spring.io/snapshot' }
+}
+
+Use Spring AI BOM
+
+Maven: Add to pom.xml:
+
+
