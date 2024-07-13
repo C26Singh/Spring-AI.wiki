@@ -1,0 +1,61 @@
+Welcome to the Spring-AI wiki!
+
+Spring AI
+incorporate artificial intelligence functionality without unnecessary complexity.
+Spring AI provides abstractions that serve as the foundation for developing AI applications.
+These abstractions have multiple implementations, enabling easy component swapping with minimal code changes.
+
+
+Spring AI provides the following features:
+Support for all major Model providers such as OpenAI, Microsoft, Amazon, Google, and Hugging Face.
+
+Supported Model types are Chat, Text to Image, Audio Transcription, Text to Speech, and more on the way.
+
+Portable API across AI providers for all models. Both synchronous and stream API options are supported. Dropping down to access model specific features is also supported.
+
+Mapping of AI Model output to POJOs.
+
+Support for all major Vector Database providers such as Apache Cassandra, Azure Vector Search, Chroma, Milvus, MongoDB Atlas, Neo4j, Oracle, PostgreSQL/PGVector, PineCone, Qdrant, Redis, and Weaviate.
+
+Portable API across Vector Store providers, including a novel SQL-like metadata filter API that is also portable.
+
+Function calling.
+
+Spring Boot Auto Configuration and Starters for AI Models and Vector Stores.
+
+ETL framework for Data Engineering.
+
+
+-----------------------------------------------------------------------------------
+Note:-GPT—Chat Generative Pre-trained Transformer
+-------------------------------------------------------------------------------
+AI Concepts
+
+AI models are algorithms designed to process and generate information, often mimicking human cognitive functions
+
+![image](https://github.com/user-attachments/assets/325cca62-5973-4b50-83af-38aa689c9d5a)
+
+Spring AI currently supports models that process input and output as language, image, and audio. 
+-------------------------------------------------------------------------------------------------
+Prompts
+inputs that guide an AI model to produce specific outputs.
+
+Prompts are essential inputs that guide AI models like ChatGPT to produce outputs. They aren't just simple strings of text but have roles that instruct the AI on behavior and context. Creating effective prompts, known as "Prompt Engineering," is crucial for getting good results. This involves treating the AI interaction like a human conversation. Research shows that even small changes in prompt language, like using encouraging phrases, can significantly improve effectiveness.
+
+------------------------------------------------------------------------------------------------
+Prompt Templates
+Creating effective prompts involves setting context and using user-specific values. Spring AI uses the StringTemplate library to manage prompts,
+similar to how views work in Spring MVC. Prompts are generated from templates with placeholders filled in by a model object.
+
+----------------------------------------------------------------------------------------------
+Embeddings
+
+![image](https://github.com/user-attachments/assets/78413678-e9ba-4d01-830c-fb1f67e108b4)
+
+Embeddings convert text, images, and videos into numerical vectors that capture the meaning of the content. The proximity of these vectors in a multi-dimensional space indicates the similarity between the inputs. Java developers don't need to understand the complex math behind embeddings, just their role in AI systems. Embeddings are useful in applications like Retrieval Augmented Generation (RAG) for tasks such as text classification, semantic search, and product recommendations. This is because they allow AI to group related concepts based on their 'location' in a semantic space.
+-----------------------------------------------------------------------------------------------
+Tokens
+Tokens are the building blocks of AI models, converting words into tokens on input and tokens back to words on output. In English, one token is about 75% of a word. Tokens are crucial because they determine the cost of using AI models and are subject to token limits, which restrict the amount of text processed in a single API call. To handle large texts, such as Shakespeare's works, you need strategies to divide the data to fit within these limits. The Spring AI project assists with this process.
+
+---------------------------------------------------------------------------------------------
+Structured Output
