@@ -84,3 +84,9 @@ Retrieval Augmented Generation (RAG) helps incorporate relevant data into AI pro
 
 --------------------------------------------------------------------------------------------------------------------
 Function Calling
+
+Large Language Models (LLMs) have outdated knowledge and can't access external data. The Function Calling mechanism connects LLMs to external APIs, providing real-time data and processing. Spring AI simplifies the code for function invocation, managing the conversation and dispatching function calls. You can define functions as @Bean and activate them in prompts. The model can make multiple function calls to gather information and generate a final response. Check the Function Calling documentation for more details on using this feature.
+
+![image](https://github.com/user-attachments/assets/5289eeff-f084-4210-a978-b39671f2cca4)
+----------------------------------------------------------------------------------------------------------------------
+Evaluating AI responses
