@@ -47,6 +47,7 @@ Retrieval Augmented Generation
 ![image](https://github.com/user-attachments/assets/2fea7131-d287-4313-8a05-76cfd9e0720e)
 ![image](https://github.com/user-attachments/assets/36295a24-98d9-4d10-9516-7a855b19a6f1)
 ![image](https://github.com/user-attachments/assets/4bf7871d-94ee-4c4c-9e67-4a062c095b31)
+![image](https://github.com/user-attachments/assets/7dddcbc2-fbaf-40b3-b8d7-1ea7c847e5e7)
 
 
 
