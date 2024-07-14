@@ -24,6 +24,7 @@ Multimodality refers to a model’s ability to simultaneously understand and pro
 ![image](https://github.com/user-attachments/assets/a90cfa54-44b4-489a-9595-e6f8872082cc)
 ![image](https://github.com/user-attachments/assets/e1e08b4a-fb77-496e-a82d-45e542e4dd1f)
 
+![image](https://github.com/user-attachments/assets/20896646-1a06-437d-8094-c0cc9242318b)
 
 
 
